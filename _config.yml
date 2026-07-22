@@ -1,0 +1,12 @@
+title: Eduardo Santos-Escriche
+description: Personal academic website of Eduardo Santos-Escriche
+url: "https://sanesedu.github.io"
+baseurl: ""
+
+markdown: kramdown
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

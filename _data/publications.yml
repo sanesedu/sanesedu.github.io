@@ -1,0 +1,11 @@
+- title: "LieAugmenter: Equivariant Learning by Discovering Symmetries with Learnable Augmentations"
+  authors:
+    - Eduardo Santos-Escriche
+    - Ya-Wei Eileen Lin
+    - Stefanie Jegelka
+  venue: "arXiv"
+  year: 2025
+  summary: >-
+    Data augmentation for geometric domains typically requires underlying symmetries to be specified a priori, which can limit generalization in cases where the symmetries are unknown or approximate. To address this, we introduce LieAugmenter, an end-to-end framework that discovers task-relevant continuous symmetries through learnable augmentations parameterized by Lie groups.
+  links:
+    paper: https://arxiv.org/abs/2506.03914

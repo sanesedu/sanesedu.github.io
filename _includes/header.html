@@ -1,0 +1,15 @@
+<header class="site-header">
+    <div class="container header-content">
+        <a href="#about" class="site-name">{{ site.data.profile.name }}</a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#publications">Publications</a></li>
+                {% if site.data.profile.cv %}
+                    <li><a href="{{ site.data.profile.cv | relative_url }}">CV</a></li>
+                {% endif %}
+            </ul>
+        </nav>
+    </div>
+</header>
