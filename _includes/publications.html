@@ -30,26 +30,6 @@
             {% if publication.summary %}
                 <p>{{ publication.summary }}</p>
             {% endif %}
-
-            <ul class="publication-links">
-                {% if publication.links.paper %}
-                    <li><a href="{{ publication.links.paper }}">Paper</a></li>
-                {% endif %}
-                {% if publication.links.code %}
-                    <li><a href="{{ publication.links.code }}">Code</a></li>
-                {% endif %}
-                {% if publication.links.project_page %}
-                    <li><a href="{{ publication.links.project_page }}">Project page</a></li>
-                {% endif %}
-                {% if publication.bibtex %}
-                    <li>
-                        <details class="bibtex">
-                            <summary>BibTeX</summary>
-                            <pre><code>{{ publication.bibtex | escape }}</code></pre>
-                        </details>
-                    </li>
-                {% endif %}
-            </ul>
         </article>
     {% endfor %}
 </section>

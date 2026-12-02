@@ -14,14 +14,6 @@
     Transformers trained with data augmentation are increasingly popular in geometric machine learning, yet it remains unclear which symmetries they can actually learn and how. We show that symmetry learnability follows a clear hierarchy across groups, and identify interpretable mechanisms through which Transformers can achieve approximate invariance, which also can serve as building blocks for learned equivariance.
   links:
     paper: https://arxiv.org/abs/2610.10305
-    project_page: https://transformers-learn-symmetries.github.io/
-  bibtex: |-
-    @inproceedings{santos-escriche2026how,
-      title={How Do Transformers Learn to Represent Symmetries?},
-      author={Eduardo Santos-Escriche and Valerie Engelmayer and Ya-Wei Eileen Lin and Stefanie Jegelka},
-      booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-      year={2026}
-    }
 - title: "LieAugmenter: Equivariant Learning by Discovering Symmetries with Learnable Augmentations"
   authors:
     - Eduardo Santos-Escriche
@@ -33,13 +25,6 @@
     Data augmentation for geometric domains typically requires underlying symmetries to be specified a priori, which can limit generalization in cases where the symmetries are unknown or approximate. To address this, we introduce LieAugmenter, an end-to-end framework that discovers task-relevant continuous symmetries through learnable augmentations parameterized by Lie groups.
   links:
     paper: https://arxiv.org/abs/2506.03914
-  bibtex: |-
-    @article{santosescriche2025lieaugmenter,
-      title={LieAugmenter: Equivariant Learning by Discovering Symmetries with Learnable Augmentations},
-      author={Santos-Escriche, Eduardo and Lin, Ya-Wei Eileen and Jegelka, Stefanie},
-      journal={arXiv preprint arXiv:2506.03914},
-      year={2025}
-    }
 - title: "Channel-Centric Spatio-Temporal Graph Networks for Network-based Intrusion Detection"
   authors:
     - Eduardo Santos-Escriche
@@ -52,15 +37,6 @@
     Timely detection of cyberattacks against critical digital infrastructures requires methods that capture both the structure and the dynamics of network traffic. We propose Channel-Centric Spatio-Temporal Graph Networks (CCSTGN), which combine a graph representation with communication channels as nodes and a continuous temporal representation, outperforming existing GNN-based intrusion detection methods.
   links:
     paper: https://doi.org/10.1109/CNS62487.2024.10735668
-  bibtex: |-
-    @inproceedings{santosescriche2024channel,
-      title={Channel-centric spatio-temporal graph networks for network-based intrusion detection},
-      author={Santos-Escriche, Eduardo and Nyberg, Jakob and Kim, Yeongwoo and D{\'a}n, Gy{\"o}rgy},
-      booktitle={2024 IEEE Conference on Communications and Network Security (CNS)},
-      pages={1--9},
-      year={2024},
-      organization={IEEE}
-    }
 - title: "A comparative study of cellular traffic prediction mechanisms"
   authors:
     - Eduardo Santos-Escriche
@@ -72,14 +48,3 @@
     The rapid growth of cellular data traffic, which 5G and 6G networks will only intensify, poses a variety of challenges for network operators. We detail the principles of multiple statistical, machine learning and deep learning mechanisms for cellular traffic prediction, and compare their performance on the same dataset.
   links:
     paper: https://doi.org/10.1007/s11276-023-03313-9
-  bibtex: |-
-    @article{santosescriche2023comparative,
-      title={A comparative study of cellular traffic prediction mechanisms},
-      author={Santos-Escriche, Eduardo and Vassaki, Stavroula and Peters, Gunnar},
-      journal={Wireless Networks},
-      volume={29},
-      number={5},
-      pages={2371--2389},
-      year={2023},
-      publisher={Springer}
-    }

@@ -4,20 +4,30 @@
     --muted: #57606a;
     --accent: #0969da;
     --border: #d8dee4;
-    --code-bg: #f6f8fa;
     --content-width: 880px;
-    color-scheme: light dark;
+    color-scheme: light;
 }
 
+/* Dark theme: follows the system setting unless the toggle picked light,
+   or is forced by the toggle. Keep both blocks in sync. */
 @media (prefers-color-scheme: dark) {
-    :root {
+    :root:not([data-theme="light"]) {
         --background: #0d1117;
         --text: #e6edf3;
         --muted: #9198a1;
         --accent: #4493f8;
         --border: #30363d;
-        --code-bg: #161b22;
+        color-scheme: dark;
     }
+}
+
+:root[data-theme="dark"] {
+    --background: #0d1117;
+    --text: #e6edf3;
+    --muted: #9198a1;
+    --accent: #4493f8;
+    --border: #30363d;
+    color-scheme: dark;
 }
 
 * {
@@ -76,8 +86,7 @@ a:focus-visible {
 }
 
 .nav-links,
-.contact-links,
-.publication-links {
+.contact-links {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 1.25rem;
@@ -88,6 +97,63 @@ a:focus-visible {
 
 .nav-links a {
     color: var(--muted);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    color: var(--accent);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.theme-toggle svg {
+    width: 1.15rem;
+    height: 1.15rem;
+}
+
+/* Moon in light mode, sun in dark mode (same selectors as the dark theme). */
+.theme-toggle .icon-sun {
+    display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon {
+        display: none;
+    }
+
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun {
+        display: block;
+    }
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+    display: block;
 }
 
 .profile {
@@ -151,11 +217,6 @@ h3 {
     margin-block: 0.4rem;
 }
 
-.publication-links {
-    margin-top: 0.6rem;
-    font-size: 0.95rem;
-}
-
 .site-footer {
     padding-block: 1.5rem;
     color: var(--muted);
@@ -193,36 +254,6 @@ h3 {
     margin-top: 0.15rem;
 }
 
-.bibtex summary {
-    color: var(--accent);
-    cursor: pointer;
-    list-style: none;
-}
-
-.bibtex summary::-webkit-details-marker {
-    display: none;
-}
-
-.bibtex summary:hover,
-.bibtex summary:focus-visible {
-    text-decoration: underline;
-}
-
-.publication-links li:has(details[open]) {
-    flex-basis: 100%;
-}
-
-.bibtex pre {
-    margin: 0.5rem 0 0;
-    padding: 0.75rem 1rem;
-    overflow-x: auto;
-    background: var(--code-bg);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    font-size: 0.8rem;
-    line-height: 1.5;
-}
-
 .news-list {
     padding-left: 0;
     list-style: none;
@@ -233,8 +264,5 @@ h3 {
 }
 
 .news-date {
-    display: inline-block;
-    min-width: 5.5rem;
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
+    font-weight: 650;
 }

@@ -6,6 +6,18 @@ lang: en
 author: Eduardo Santos-Escriche
 image: /assets/images/eduardo_600.jpg
 
+twitter:
+  username: sanesedu
+  card: summary
+
+social:
+  name: Eduardo Santos-Escriche
+  links:
+    - https://www.linkedin.com/in/eduardo-santos-escriche/
+    - https://x.com/sanesedu
+    - https://scholar.google.com/citations?user=p1Y6sOpYWuUC
+    - https://github.com/sanesedu
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
