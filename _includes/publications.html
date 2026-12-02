@@ -1,9 +1,7 @@
 <section id="publications" class="section">
     <h2>Publications</h2>
 
-    {% assign publications = site.data.publications | sort: "year" | reverse %}
-
-    {% for publication in publications %}
+    {% for publication in site.data.publications %}
         <article class="publication">
             <h3>
                 {% if publication.links.paper %}
@@ -17,9 +15,11 @@
                 {% for author in publication.authors %}
                     {% if author == site.data.profile.name %}
                         <strong>{{ author }}</strong>
-                    {% else %}
+                    {%- else -%}
                         {{ author }}
-                    {% endif %}{% unless forloop.last %}, {% endunless %}
+                    {%- endif -%}
+                    {%- if publication.equal_contribution contains author %}*{% endif -%}
+                    {% unless forloop.last %}, {% endunless %}
                 {% endfor %}
             </p>
 
@@ -38,8 +38,16 @@
                 {% if publication.links.code %}
                     <li><a href="{{ publication.links.code }}">Code</a></li>
                 {% endif %}
-                {% if publication.links.project %}
-                    <li><a href="{{ publication.links.project }}">Project</a></li>
+                {% if publication.links.project_page %}
+                    <li><a href="{{ publication.links.project_page }}">Project page</a></li>
+                {% endif %}
+                {% if publication.bibtex %}
+                    <li>
+                        <details class="bibtex">
+                            <summary>BibTeX</summary>
+                            <pre><code>{{ publication.bibtex | escape }}</code></pre>
+                        </details>
+                    </li>
                 {% endif %}
             </ul>
         </article>

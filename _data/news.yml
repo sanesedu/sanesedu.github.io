@@ -1,0 +1,5 @@
+# Newest first. The News section and its nav link appear once this file has entries.
+# `text` supports inline Markdown (links, emphasis).
+#
+- date: 2026-09-24
+  text: "Our paper *How Do Transformers Learn to Represent Symmetries?* was accepted at NeurIPS 2026."

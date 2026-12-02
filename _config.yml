@@ -2,6 +2,13 @@ title: Eduardo Santos-Escriche
 description: Personal academic website of Eduardo Santos-Escriche
 url: "https://sanesedu.github.io"
 baseurl: ""
+lang: en
+author: Eduardo Santos-Escriche
+image: /assets/images/eduardo_600.jpg
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 markdown: kramdown
 

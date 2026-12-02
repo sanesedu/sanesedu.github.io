@@ -5,6 +5,9 @@
         <nav aria-label="Main navigation">
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
+                {% if site.data.news %}
+                    <li><a href="#news">News</a></li>
+                {% endif %}
                 <li><a href="#publications">Publications</a></li>
                 {% if site.data.profile.cv %}
                     <li><a href="{{ site.data.profile.cv | relative_url }}">CV</a></li>
