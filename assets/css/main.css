@@ -95,23 +95,23 @@ a:focus-visible {
     list-style: none;
 }
 
+.nav-links {
+    align-items: center;
+}
+
 .nav-links a {
     color: var(--muted);
 }
 
-.header-actions {
+/* The button is as wide as its icon, so it gets the same spacing as the
+   links and lines up with the container's right edge. The padding plus
+   equal negative margin keeps a larger click target without moving it. */
+.theme-toggle {
     display: flex;
     align-items: center;
-    gap: 1.25rem;
-}
-
-.theme-toggle {
-    display: inline-flex;
-    align-items: center;
     justify-content: center;
-    width: 2rem;
-    height: 2rem;
-    padding: 0;
+    padding: 0.3rem;
+    margin: -0.3rem;
     color: var(--muted);
     background: none;
     border: 0;
@@ -129,8 +129,9 @@ a:focus-visible {
 }
 
 .theme-toggle svg {
-    width: 1.15rem;
-    height: 1.15rem;
+    display: block;
+    width: 1.1rem;
+    height: 1.1rem;
 }
 
 /* Moon in light mode, sun in dark mode (same selectors as the dark theme). */
